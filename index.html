@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=\, initial-scale=1.0">
+    <title>Document</title>
+    
+</head>
+<body>
+    <nav class="block">
+        <p class="paragrapgh">
+            Welcome to my website           
+        </p>
+    </nav>
+
+        
+
+    <div class="block">
+        <!-- <h4>Hey there, My name is <span onclick="alert('Hey')"  id="username">Piyush Garg</span></h4> -->
+        <h4 id="name-block">Hey there, My name is <span id="username">Piyush Garg</span></h4>
+
+        
+
+        <p class="block remove">Here is a code for you</p>
+        <pre><code>console.log('Hey there')</code></pre>
+    </div>
+
+    <!-- <button onclick="console.log('Hey i m Clicked')">Click me</button> -->
+    
+    <!-- <button onclick="handlebuttonClick()">Click me</button>
+      -->
+
+      <button id="clickButton">Click me</button>
+      
+    <script>
+
+// console.log(document.querySelector('body').children);
+
+const allChildren=document.querySelector('body').children;
+for(let i=0;i<allChildren.length;i++){
+    allChildren.item(i).addEventListener('click',()=>{
+        allChildren.item(i).remove();
+    });
+}
+
+// function handlebuttonClick(){
+//     console.log('Hey i m Clicked');
+//     alert('That button is clicked');
+// }
+
+// const el=document.getElementById('clickButton');
+
+// const nameBlock=document.getElementById('name-block');
+
+// el.addEventListener('click',()=>{
+// if(nameBlock.style.color==='red'){
+//     nameBlock.style.color='blue';
+// }
+// else{
+//     nameBlock.style.color='red';
+// }
+// });
+
+// el.addEventListener('click',()=>{
+// nameBlock.style.color='red';
+// console.log(nameBlock.style.color);
+// });
+
+// el.addEventListener('click',()=>{
+//     console.log('Hey i m Clicked');
+//     alert('That button is clicked');
+// });
+
+// el.onclick=function(){
+//     console.log('Hey i m Clicked');
+//     alert('That button is clicked');
+// }
+
+// el.onclick=()=>{
+//     console.log('Hey i m Clicked');
+//     alert('That button is clicked');
+// }
+
+// function doSomething(){
+//     console.log('Hey i m Clicked');
+//     alert('That button is clicked');
+// }
+
+// el.addEventListener('click',doSomething);
+
+// el.addEventListener('click',function(){
+//     console.log('Hey i m Clicked');
+//     alert('That button is clicked');
+
+// });
+
+// el.addEventListener('click',()=>{
+//     console.log('Hey i m Clicked');
+//     alert('That button is clicked');
+
+// });
+
+</script>
+
+<script>
+
+// const el=document.getElementById('clickButton');
+// el.onclick=()=>{
+//     console.log('Hacked');
+// }
+
+// el.addEventListener('click',()=>{
+//     console.log('Hacked');
+// }
+
+</script>
+
+</body>
+</html>
